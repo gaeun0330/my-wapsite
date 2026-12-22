@@ -1,0 +1,214 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="제주시에서 행정직 공무원의 길을 고민하는 김가은의 포트폴리오입니다."
+    />
+    <meta name="theme-color" content="#f3f1eb" />
+    <title>김가은 — Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Noto+Sans+KR:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">본문으로 건너뛰기</a>
+
+    <header class="site-header">
+      <a class="wordmark" href="#top" aria-label="처음으로 이동">P—</a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+        <span class="menu-toggle__label">MENU</span>
+        <span class="menu-toggle__icon" aria-hidden="true"><i></i><i></i></span>
+      </button>
+      <nav class="site-nav" id="site-nav" aria-label="주요 메뉴">
+        <a href="#about">ABOUT</a>
+        <a href="#work">WORK</a>
+        <a href="#experience">EXPERIENCE</a>
+        <a href="#contact">CONTACT <span aria-hidden="true">↗</span></a>
+      </nav>
+    </header>
+
+    <main id="main">
+      <section class="hero" id="top" aria-labelledby="hero-title">
+        <div class="hero__topline">
+          <span>PERSONAL PORTFOLIO</span>
+          <span class="availability"><span class="availability__dot"></span> OPEN TO OPPORTUNITIES</span>
+        </div>
+        <h1 class="hero__title" id="hero-title">
+          <span>THINGS</span>
+          <span class="hero__title-middle">I <em>MAKE</em></span>
+          <span>MATTER<span class="hero__period">.</span></span>
+        </h1>
+        <div class="hero__bottom">
+          <p class="hero__intro">제주시에서 행정직 공무원의 길을 고민하는 김가은입니다.</p>
+          <a class="round-link" href="#about" aria-label="About 섹션으로 이동">
+            <span aria-hidden="true">↓</span>
+          </a>
+          <span class="hero__index">SCROLL TO EXPLORE <span>01 — 04</span></span>
+        </div>
+        <div class="hero__shape hero__shape--one" aria-hidden="true"></div>
+        <div class="hero__shape hero__shape--two" aria-hidden="true"></div>
+      </section>
+
+      <section class="intro section-shell" id="about" aria-labelledby="about-title">
+        <div class="section-label">
+          <span class="section-number">01 / 04</span>
+          <span>ABOUT</span>
+        </div>
+        <div class="intro__content">
+          <p class="eyebrow">A LITTLE ABOUT ME</p>
+          <h2 id="about-title">안녕하세요,<br /><span>김가은</span>입니다.</h2>
+          <p class="intro__body">
+            제주시에서 생활하며 지역 주민의 일상에 도움이 되는 행정에 관심을 두고 있습니다.
+            행정직 공무원의 길을 고민하며, 공공의 일을 통해 더 나은 지역사회를 만드는 데
+            기여하고 싶습니다.
+          </p>
+          <div class="about-details">
+            <div class="about-detail">
+              <span class="about-detail__label">ROLE</span>
+              <span class="about-detail__value">행정직 공무원에 관심</span>
+            </div>
+            <div class="about-detail">
+              <span class="about-detail__label">LOCATION</span>
+              <span class="about-detail__value">제주시</span>
+            </div>
+            <div class="about-detail">
+              <span class="about-detail__label">FOCUS</span>
+              <span class="about-detail__value">공공 행정 · 지역사회</span>
+            </div>
+          </div>
+        </div>
+        <div class="portrait-card">
+          <img
+            class="portrait-card__image"
+            src="assets/public-service.svg"
+            alt="차분한 색감으로 그린 공공 행정기관 일러스트"
+          />
+          <span class="portrait-card__caption">PUBLIC SERVICE · JEJU</span>
+        </div>
+      </section>
+
+      <section class="work section-shell" id="work" aria-labelledby="work-title">
+        <div class="section-label">
+          <span class="section-number">02 / 04</span>
+          <span>SELECTED WORK</span>
+        </div>
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">A SELECTION OF MY WORK</p>
+            <h2 id="work-title">만든 것들<span class="heading-period">.</span></h2>
+          </div>
+          <p class="section-heading__note">프로젝트를 선택하면<br />더 자세한 내용을 볼 수 있어요.</p>
+        </div>
+
+        <div class="project-grid">
+          <article class="project-card project-card--wide">
+            <div class="project-art project-art--sunset" aria-hidden="true">
+              <span class="art-sun"></span><span class="art-horizon"></span>
+              <span class="art-caption">PROJECT / 01</span>
+            </div>
+            <div class="project-meta">
+              <div><span class="project-type">프로젝트 유형 · 연도</span><h3>프로젝트 이름을 입력해 주세요</h3></div>
+              <span class="project-arrow" aria-hidden="true">↗</span>
+            </div>
+            <p class="project-description">프로젝트에서 맡은 역할과 해결한 문제를 간단히 소개해 주세요.</p>
+          </article>
+          <article class="project-card">
+            <div class="project-art project-art--garden" aria-hidden="true">
+              <span class="art-leaf art-leaf--one"></span><span class="art-leaf art-leaf--two"></span>
+              <span class="art-caption">PROJECT / 02</span>
+            </div>
+            <div class="project-meta">
+              <div><span class="project-type">프로젝트 유형 · 연도</span><h3>프로젝트 이름을 입력해 주세요</h3></div>
+              <span class="project-arrow" aria-hidden="true">↗</span>
+            </div>
+            <p class="project-description">프로젝트에서 맡은 역할과 해결한 문제를 간단히 소개해 주세요.</p>
+          </article>
+          <article class="project-card">
+            <div class="project-art project-art--blueprint" aria-hidden="true">
+              <span class="blueprint-shape blueprint-shape--one"></span>
+              <span class="blueprint-shape blueprint-shape--two"></span>
+              <span class="art-caption">PROJECT / 03</span>
+            </div>
+            <div class="project-meta">
+              <div><span class="project-type">프로젝트 유형 · 연도</span><h3>프로젝트 이름을 입력해 주세요</h3></div>
+              <span class="project-arrow" aria-hidden="true">↗</span>
+            </div>
+            <p class="project-description">프로젝트에서 맡은 역할과 해결한 문제를 간단히 소개해 주세요.</p>
+          </article>
+        </div>
+        <p class="work-footnote">더 많은 프로젝트가 있다면 이 카드 구조를 복사해 추가해 주세요.</p>
+        <div class="work-marquee" aria-label="포트폴리오 작업 소개">
+          <div class="work-marquee__track">
+            <span>MADE WITH INTENTION</span><span aria-hidden="true">✳</span>
+            <span>BUILT FOR PEOPLE</span><span aria-hidden="true">✳</span>
+            <span>MADE WITH INTENTION</span><span aria-hidden="true">✳</span>
+            <span>BUILT FOR PEOPLE</span><span aria-hidden="true">✳</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="experience section-shell" id="experience" aria-labelledby="experience-title">
+        <div class="section-label">
+          <span class="section-number">03 / 04</span>
+          <span>EXPERIENCE</span>
+        </div>
+        <div class="experience__main">
+          <div class="section-heading section-heading--compact">
+            <div><p class="eyebrow">EDUCATION & CERTIFICATES</p><h2 id="experience-title">학력·자격<span class="heading-period">.</span></h2></div>
+          </div>
+          <div class="timeline">
+            <span class="timeline-progress" aria-hidden="true"></span>
+            <article class="timeline-item">
+              <span class="timeline-date">재학 중</span>
+              <div><h3>제주중앙고등학교</h3><p>현재 재학 중입니다.</p></div>
+              <span class="timeline-plus" aria-hidden="true">+</span>
+            </article>
+            <article class="timeline-item">
+              <span class="timeline-date">CERTIFICATES</span>
+              <div><h3>ITQ · SMAT · 컴퓨터그래픽기능사</h3><p>보유 자격증</p></div>
+              <span class="timeline-plus" aria-hidden="true">+</span>
+            </article>
+            <article class="timeline-item">
+              <span class="timeline-date">추가 정보</span>
+              <div><h3>이력이나 활동을 추가해 주세요</h3><p>소개하고 싶은 활동이나 경험이 있다면 적어주세요.</p></div>
+              <span class="timeline-plus" aria-hidden="true">+</span>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="contact" id="contact" aria-labelledby="contact-title">
+        <div class="section-shell contact__inner">
+          <div class="section-label section-label--light">
+            <span class="section-number">04 / 04</span>
+            <span>GET IN TOUCH</span>
+          </div>
+          <p class="eyebrow">HAVE A PROJECT IN MIND?</p>
+          <h2 id="contact-title">이야기를<br />나눠볼까요<span>?</span></h2>
+          <p class="contact__copy">연락을 기다리는 문장이나 함께 일하고 싶은 마음을 적어주세요.</p>
+          <div class="contact-link">
+            <span>이메일 주소를 입력해 주세요</span><span aria-hidden="true">↗</span>
+          </div>
+          <div class="social-links" aria-label="소셜 링크">
+            <span>소셜 링크를 추가해 주세요</span>
+          </div>
+          <div class="contact__decoration" aria-hidden="true">✳</div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <a class="wordmark" href="#top" aria-label="처음으로 이동">P—</a>
+      <span>© <span id="current-year"></span> PERSONAL PORTFOLIO</span>
+      <a href="#top" class="back-to-top">BACK TO TOP ↑</a>
+    </footer>
+  </body>
+</html>
